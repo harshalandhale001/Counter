@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tap Counter</title>
+  <style>
+    body { font-family: Arial; text-align: center; margin-top: 60px; }
+    h2 { font-size: 80px; margin: 20px; }
+    button { font-size: 24px; padding: 10px 24px; }
+  </style>
+</head>
+<body>
+  <h1>Tap Counter</h1>
+  <h2 id="number">0</h2>
+  <button onclick="add()">+1</button>
+  <button onclick="minus()">-1</button>
+  <button onclick="reset()">Reset</button>
+
+  <script>
+    let count = 0;
+
+    function add() {
+      count = count + 1;
+      show();
+    }
+    function minus() {
+  if (count > 0) {
+    count = count - 1;
+    show();
+  }
+}
+
+    function reset() {
+      count = 0;
+      show();
+    }
+
+    function show() {
+      document.getElementById("number").textContent = count;
+    }
+  </script>
+</body>
+</html>
